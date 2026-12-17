@@ -8,7 +8,7 @@ const Banner = () => (
   <Section>
     <CTABanner
       title="Lorem ipsum dolor sit amet consectetur adipisicing elit."
-      subtitle="Start your Free Trial."
+      subtitle="Try it free for 30 days."
       button={
         <Link href="https://creativedesignsguru.com/category/nextjs/">
           <Button>Get Started</Button>
